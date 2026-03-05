@@ -115,3 +115,30 @@ button:active {
         max-width: 10rem;
     }
 }
+
+
+
+/* Individual Round "Flash" Effects */
+.round-win { animation: flash-green 0.5s ease-out; }
+.round-loss { animation: flash-red 0.5s ease-out; }
+
+@keyframes flash-green {
+  0% { background-color: rgba(34, 197, 94, 0.4); }
+  100% { background-color: var(--bg-color); }
+}
+
+@keyframes flash-red {
+  0% { background-color: rgba(239, 68, 68, 0.4); }
+  100% { background-color: var(--bg-color); }
+}
+
+/* Big Final Win/Loss Styles */
+.final-victory {
+  background: radial-gradient(circle, #1e293b 0%, #064e3b 100%) !important;
+  border: 5px solid #22c55e;
+}
+
+.final-defeat {
+  background: radial-gradient(circle, #1e293b 0%, #450a0a 100%) !important;
+  border: 5px solid #ef4444;
+}
